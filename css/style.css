@@ -1,0 +1,44 @@
+
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #e3f2fd;
+        }
+
+        /* HEADER */
+        .top-header {
+            background-color: #f09fcb;
+            color: white;
+            padding: 20px;
+            font-size: 24px;
+            font-weight: bold;
+        }
+
+        /* FORM */
+        .form-container {
+            max-width: 450px;
+            margin: 40px auto;
+            background: rgb(255, 225, 247);
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+            border-top: 6px solid #f09fcb;
+        }
+
+        /* FOOTER (label di bawah) */
+        .footer {
+            text-align: center;
+            margin-top: 15px;
+            font-size: 12px;
+            color: #000000;
+            opacity: 0.8;
+        }
+
+        /* ANIMASI */
+        .fade-in {
+            animation: fadeIn 1.5s ease-in;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
